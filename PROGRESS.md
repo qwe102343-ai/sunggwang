@@ -1,16 +1,15 @@
-# 진행 상황 (2026-12-22)
+# 진행 상황 (2026-12-23)
 
 앱 주소: https://qwe102343-ai.github.io/sunggwang/
 
 ## 끝난 일
 - [x] 앱 제작. 로컬 Firebase 에뮬레이터로 기기 간 동기화, 오프라인 기록, 백업, 타인 접근 차단 시험 통과
 - [x] 저장소 공개, GitHub Pages 켜기 (로그인 화면이 보이는 것까지 확인)
+- [x] Firebase 프로젝트 `choi0212` 만들기 (Spark 무료 요금제), `config.js`에 연결 값 넣기
 
 ## 남은 일
-- [ ] Firebase 프로젝트 만들기 (무료, 카드 등록 불필요)
-- [ ] Authentication: 이메일/비밀번호 켜기(이메일 링크는 끔), 사용자 1명 추가
-- [ ] Firestore: 서울(asia-northeast3), 프로덕션 모드로 만들고 `firestore.rules` 내용을 규칙 탭에 게시
-- [ ] 프로젝트 설정 > 내 앱 > 웹 앱 등록 후 나온 `firebaseConfig`를 `config.js`의 `window.FIREBASE_CONFIG`에 넣고 푸시
+- [ ] 확인 필요 - Authentication: 이메일/비밀번호 켜기(이메일 링크는 끔), 사용자 1명 추가
+- [ ] 확인 필요 - Firestore(만들어짐, 규칙 게시 여부는 로그인해서 확인): 서울(asia-northeast3), 프로덕션 모드로 만들고 `firestore.rules` 내용을 규칙 탭에 게시
 - [ ] 기존 가계부 기록 옮기기: 옮기기 직전에 백업 파일을 새로 만들어 앱의 [백업 불러오기]로 넣기 (같은 기록은 중복되지 않음)
 - [ ] 휴대폰 홈 화면에 추가한 다음, 그 아이콘으로 열어서 로그인
 - [ ] 실제 휴대폰과 PC에서 서로 반영되는지 확인
